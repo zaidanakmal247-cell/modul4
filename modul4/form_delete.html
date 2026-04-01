@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hapus Mahasiswa</title>
+</head>
+<body>
+    <h2>Hapus Mahasiswa</h2>
+    <form method="post" action="delete.php">
+        <label for="id">ID Mahasiswa:</label>
+        <input type="number" name="id" required><br><br>
+
+        <button type="submit">Hapus</button>
+    </form>
+</body>
+</html>
